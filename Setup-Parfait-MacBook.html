@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Setup Mac Alexis — Collection Parfaite</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fafaf9;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.8);
+            border-bottom: 1px solid #e5e5e5;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(20px);
+        }
+
+        nav {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem 3rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 300;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: 0.875rem;
+            color: #666;
+            font-weight: 300;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 4rem 3rem;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .intro p {
+            font-size: 1.125rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 300;
+        }
+
+        h2 {
+            font-size: 2rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 3rem;
+            font-size: 0.875rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e5e5e5;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-image {
+            background: linear-gradient(135deg, #f5f5f4 0%, #e7e5e4 100%);
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 200px;
+        }
+
+        .card-content {
+            padding: 2rem;
+        }
+
+        .category {
+            font-size: 0.75rem;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .description {
+            color: #666;
+            font-size: 0.875rem;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.875rem;
+        }
+
+        .stars {
+            color: #fbbf24;
+        }
+
+        .rating-count {
+            color: #666;
+        }
+
+        .price {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #000;
+        }
+
+        .link {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background: black;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+
+        .link:hover {
+            background: #333;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            font-size: 0.875rem;
+            border-top: 1px solid #e5e5e5;
+            margin-top: 4rem;
+        }
+        
+       .card-image img {
+       max-width: 100%;
+       max-height: 180px;
+       object-fit: contain;
+      }
+
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div>
+                <h1>Setup Mac Alexis</h1>
+                <div class="subtitle">Collection Parfaite</div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <div class="intro">
+            <p>Une sélection minutieuse d'équipements premium pour créer l'environnement de travail Apple parfait. Chaque produit a été choisi pour son excellence et sa compatibilité.</p>
+        </div>
+
+        <h2>L'Essentiel</h2>
+
+        <div class="grid">
+            <!-- MacBook Pro M2 -->
+            <div class="card">
+               <div class="card-image">
+    <img src="1.jpg" alt="MacBook Pro 13p M2">
+</div>
+                <div class="card-content">
+                    <div class="category">Ordinateur</div>
+                    <h3 class="card-title">MacBook Pro 13" M2</h3>
+                    <p class="description">Apple M2 avec CPU 8 cœurs et GPU 10 cœurs • 8Go RAM • SSD 256Go • Reconditionné</p>
+                    <div class="meta">
+                        <div class="rating">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-count">Reconditionné</span>
+                        </div>
+                        <div class="price">836€</div>
+                    </div>
+                    <a href="https://www.backmarket.fr/fr-fr/p/macbook-pro-13-2022-m2-avec-cpu-8-curs-et-8go-ram-ssd-256go-azerty-francais/25d2b6dd-d1d8-463b-b05e-a80553fb2787" target="_blank" class="link">VOIR SUR BACK MARKET</a>
+                </div>
+            </div>
+
+            <!-- Logitech MX Master 3S -->
+            <div class="card">
+               <div class="card-image">
+    <img src="2.jpg" alt="Logitech MX Master 3S">
+</div>
+                <div class="card-content">
+                    <div class="category">Périphérique</div>
+                    <h3 class="card-title">Logitech MX Master 3S</h3>
+                    <p class="description">Souris Bluetooth Sans Fil avec Défilement Ultra-Rapide, Ergonomique, DPI 8K, Suivi sur Verre • Pale Grey</p>
+                    <div class="meta">
+                        <div class="rating">
+                            <span class="stars">★★★★½</span>
+                            <span class="rating-count">(3,147)</span>
+                        </div>
+                        <div class="price">95€</div>
+                    </div>
+                    <a href="https://www.amazon.fr/Logitech-Master-pour-Mac-Ultra-Rapide/dp/B07W6HXQ9J" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+
+            <!-- YUNZII AL80 Keyboard -->
+            <div class="card">
+                              <div class="card-image">
+    <img src="3.jpg" alt="YUNZII AL80 Keyboard">
+</div>
+                <div class="card-content">
+                    <div class="category">Périphérique</div>
+                    <h3 class="card-title">YUNZII AL80 Wireless</h3>
+                    <p class="description">Mechanical Keyboard, All CNC Aluminium, Smart LCD Display, Hot Plug Spacer Mount 75% Layout avec Button • Cocoa Cream v2</p>
+                    <div class="meta">
+                        <div class="rating">
+                            <span class="stars">★★★★½</span>
+                            <span class="rating-count">(429)</span>
+                        </div>
+                        <div class="price">96€</div>
+                    </div>
+                    <a href="https://www.amazon.fr/YUNZII-AL80-Clavier-M%C3%A9canique-Aluminium/dp/B0DT726BF2" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+
+            <!-- Écran Philips -->
+            <div class="card">
+                                              <div class="card-image">
+    <img src="4.jpg" alt="Écran Philips">
+</div>
+                <div class="card-content">
+                    <div class="category">Écran</div>
+                    <h3 class="card-title">Philips Evnia 32M2C5501</h3>
+                    <p class="description">Moniteur de jeu incurvé QHD 32 pouces, 180 Hz, 1 ms GtG, FreeSync Premium (2560x1440, 2x HDMI 2.0, 1x DisplayPort) • 4 Bases</p>
+                    <div class="meta">
+                      <div class="rating">
+                          <span class="stars">★★★★½</span>
+                          <span class="rating-count">(151) • Limited time deal</span>
+                      </div>
+                      <div class="price">249,99€</div>
+                   </div>
+                    <a href="https://www.amazon.fr/Philips-Evnia-32M2C5501-2560x1440-DisplayPort1-4/dp/B0DF7LPJSR" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+
+            <!-- Écran ASUS -->
+            <div class="card">
+                                                             <div class="card-image">
+    <img src="5.jpg" alt="Écran Philips">
+</div>
+                <div class="card-content">
+                    <div class="category">Écran</div>
+                    <h3 class="card-title">ASUS ProArt PA279CRV</h3>
+                    <p class="description">27-inch Professional Monitor</p>
+                    <div class="meta">
+                      <div class="rating">
+                          <span class="stars">★★★★½</span>
+                          <span class="rating-count">(423)</span>
+                      </div>
+                      <div class="price">447,94€</div>
+                 </div>
+                    <a href="https://www.amazon.fr/dp/B0BQPSX5CR" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+        </div>
+
+        <h2>Les Rajouts</h2>
+        <p class="section-subtitle">Pour perfectionner votre expérience</p>
+
+        <div class="grid">
+            <!-- Tapis de souris -->
+            <div class="card">
+                   <div class="card-image">
+    <img src="6.jpg" alt="Écran Philips">
+</div>
+                <div class="card-content">
+                    <div class="category">Accessoire</div>
+                    <h3 class="card-title">Sidorenko Gaming Mousepad</h3>
+                    <p class="description">Tapis de Souris Gaming XXL • Surface lisse pour une glisse optimale • Base antidérapante • Blanc</p>
+                    <div class="meta">
+    <div class="rating">
+        <span class="stars">★★★★★</span>
+        <span class="rating-count">Premium</span>
+    </div>
+    <div class="price">16,97€</div>
+</div>
+
+                    <a href="https://www.amazon.fr/Sidorenko-Tapis-Souris-Gaming-Antid%C3%A9rapant/dp/B07KFBXGM8" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+
+            <!-- Bras d'écran -->
+            <div class="card">
+                   <div class="card-image">
+    <img src="7.jpg" alt="Écran Philips">
+</div>
+
+                <div class="card-content">
+                    <div class="category">Support</div>
+                    <h3 class="card-title">Ergosolid Monitor Stand</h3>
+                    <p class="description">Bras PC Monitor, Ergonomic Articulated Arm Gas Spring, 17-30 Inch, VESA 75 mm et 100 mm, 360° Rotatable</p>
+                    <div class="meta">
+    <div class="rating">
+        <span class="stars">★★★★½</span>
+        <span class="rating-count">(3,623)</span>
+    </div>
+    <div class="price">34,99€</div>
+</div>
+
+                    <a href="https://www.amazon.fr/Ergosolid-Support-Moniteur-Articul%C3%A9-Ergonomique/dp/B0FHHRQSTL" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+
+            <!-- AirPods Max -->
+            <div class="card">
+                  <div class="card-image">
+    <img src="8.jpg" alt="Écran Philips">
+</div>
+                <div class="card-content">
+                    <div class="category">Audio</div>
+                    <h3 class="card-title">Apple AirPods Max</h3>
+                    <p class="description">Wireless Over-Ear Headphones, Pro Level Active Noise Reduction, Transparency Mode, Custom Space Audio, USB C Charging • Starlight</p>
+                   <div class="meta">
+    <div class="rating">
+        <span class="stars">★★★★½</span>
+        <span class="rating-count">(9,489)</span>
+    </div>
+    <div class="price">519€</div>
+</div>
+
+                    <a href="https://www.amazon.fr/Apple-Circum-auriculaire-r%C3%A9duction-Transparence-personnalis%C3%A9/dp/B0DGJ74WP3" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+
+            <!-- MOFT Stand -->
+            <div class="card">
+                   <div class="card-image">
+    <img src="9.jpg" alt="Écran Philips">
+</div>
+
+                <div class="card-content">
+                    <div class="category">Accessoire</div>
+                    <h3 class="card-title">MOFT Laptop Stand</h3>
+                    <p class="description">Support pour Bureau, Adhesive Laptop Stand avec Open Design for Heat Dissipation, 2 Adjustable Viewing Angles, Compatible with 11"-16" Laptops • Misty Cove</p>
+                    <div class="meta">
+    <div class="rating">
+        <span class="stars">★★★★½</span>
+        <span class="rating-count">(4,431)</span>
+    </div>
+    <div class="price">24,99€</div>
+</div>
+
+                    <a href="https://www.amazon.fr/MOFT-Ensemble-dorganisateur-c%C3%A2bles-Silicone/dp/B0DJ2XMSBV" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+
+            <!-- Lampe écran -->
+            <div class="card">
+                  <div class="card-image">
+    <img src="10.jpg" alt="Écran Philips">
+</div>
+                <div class="card-content">
+                    <div class="category">Éclairage</div>
+                    <h3 class="card-title">Quntis PC Screen Lamp</h3>
+                    <p class="description">Lampe avec Remote Control, Adjustable Screen Light Automatic Dimming, LED USB Computer Lamp 40 cm Monitor Light Bar Lighting pour Office Gaming</p>
+                   <div class="meta">
+    <div class="rating">
+        <span class="stars">★★★★½</span>
+        <span class="rating-count">(17,921)</span>
+    </div>
+    <div class="price">49,99€</div>
+</div>
+
+                    <a href="https://www.amazon.fr/gp/product/B08DKQ3JG1/ref=ewc_pr_img_18?smid=A2U34FC59LMTZ2&th=1" target="_blank" class="link">VOIR SUR AMAZON</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Setup Mac Alexis — Conçu avec attention aux détails</p>
+        <p style="margin-top: 0.5rem; font-size: 0.75rem;">Tous les produits sont disponibles sur Amazon.fr</p>
+    </footer>
+</body>
+</html>
